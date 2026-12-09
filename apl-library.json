@@ -1,20 +1,20 @@
 {
-  "name": "fastcluster",
-  "package": "fastcluster",
-  "version": "1.0.0",
-  "title": "مكتبة fastcluster — مكتبة fastcluster للغة APL للغة APL",
-  "description": "مكتبة fastcluster للغة APL. كلمات عربية للغة APL تلف حزمة fastcluster.",
-  "entry": "fastcluster_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "fastcluster"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "fastcluster"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-fastcluster"
+ "name": "fastcluster",
+ "package": "fastcluster",
+ "version": "1.0.0",
+ "title": "مكتبة fastcluster للغة APL",
+ "description": "مكتبة fastcluster للغة APL. كلمات عربية للغة APL تلف حزمة fastcluster.",
+ "entry": "fastcluster_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "fastcluster"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "fastcluster"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-fastcluster"
 }
